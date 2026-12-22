@@ -42,7 +42,7 @@
     "next-auth": "^4.24.11",
     "next-themes": "^0.2.1",
     "nextjs-toploader": "^3.8.16",
-    "octokit": "^4.0.2",
+    "octokit": "^5.0.7",
     "openai": "^6.10.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
